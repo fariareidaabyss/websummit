@@ -1528,7 +1528,11 @@ ul{
         }
 
         /* Title */
-        & .newsletter-text{ text-align: center; }
+        & .newsletter-text{ 
+            text-align: center; 
+
+            & h2{ margin-top: 0; }
+        }
 
         /* Buttons */
         & .tickets-nav-buttons-wrapper{
@@ -1555,7 +1559,7 @@ ul{
 
 
             & button{
-                max-width: 25rem;
+                width: 100%;
                 cursor: pointer;
 
                 transition: background-color 0.15s ease-out, color 0.15s ease-out;
@@ -2363,6 +2367,10 @@ ul{
 
 
     /* Tickets */
+    #tickets-form{
+        width: min(100% - 1.875rem, 60.25rem);
+    }
+
     .tickets-schedule-grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 /* ============================================================ */
@@ -2632,7 +2640,14 @@ ul{
         cursor: pointer;
     }
 
+
+
+    /* Tickets */
+    #button-show-form button{
+        max-width: 25rem;
+    }
     
+
 
     /* Footer */
     .footer-wrapper{

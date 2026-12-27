@@ -15,6 +15,7 @@ function ShowButtons(ids) {
 }
 
 function SwitchPage(page) {
+    // Hide/Show Page
     pages.forEach((element, i) => element.style.display = (i + 1 === page) ? "grid" : "none");
     ShowButtons(pageButtons[page]);
 }
