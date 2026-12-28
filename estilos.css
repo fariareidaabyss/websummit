@@ -2640,6 +2640,10 @@ ul{
         cursor: pointer;
     }
 
+    .review-content {
+        padding: 0;
+    }
+
 
 
     /* Tickets */
